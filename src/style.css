@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F7F3EE;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+
+
+.brand-name {
+    font-family:  fantasy, Times, serif, sans-serif;
+    font-weight: 200;
+    word-spacing: 3px;
+    letter-spacing: 3px;
+    padding-left: 20px;
+    text-shadow: 3px 6px 7px #d97757;
+     color: #1f1f1f;
+    -webkit-text-stroke: 0.5px #D97757;
+}
+
+.buttons {
+    display: flex;
+    gap: 40px;
+}
+
+#homebtn {
+    cursor: pointer;
+    background-color: #1f1f1f;
+    border: 2px solid #D97757;
+    border-radius: 15px;
+    padding: 17px 50px;
+    color: #f7f3ee;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+#menubtn {
+    cursor: pointer;
+    background-color: #1F1F1F;
+    border: 2px solid #d97757;
+    border-radius: 15px;
+    padding: 17px 50px;
+    color: #F7F3EE;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
+
+#contactbtn {
+    cursor: pointer;
+      background-color: #1F1F1F;
+    border: 2px solid #d97757;
+    border-radius: 15px;
+    padding: 17px 50px;
+    color: #F7F3EE;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
+
+#menubtn:hover, #homebtn:hover, #contactbtn:hover {
+    background-color: #F7F3EE;
+    color: #1F1F1F;
+    box-shadow: 2px 7px 5px #D97757,
+    2px 4px 0px orange,
+     1px 2px 0px rgb(243, 179, 60)
+}
+
+#content {
+    padding: 50px;
+    text-align: center;
+}
+
+#content h1 {
+    text-align: center;
+    font-family: 'Roboto', 'Times new roman', sans-serif;
+    background-color: #ddd2c2;
+    padding: 10px 0;
+    width: 70%;
+    margin: 0 auto;
+    border: 1px solid #1f1f1f;
+    border-radius: 10px;
+}
+
+#content h2 {
+    font-family: 'Roboto', 'Times new roman', sans-serif;
+    background-color: #d97757;
+    padding: 10px 0;
+    width: 30%;
+    margin: 20px auto;
+     border-radius: 10px;
+     border: 2px solid #1f1f1f;
+}
+
+#content p {
+    font-family: 'Roboto', 'Times new roman', sans-serif;
+    font-weight: bold;
+    width: 70%;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+#content h5 {
+    font-family: 'Roboto', 'Times new roman', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    width: 50%;
+    margin: 0 auto;
+    padding: 10px;
+    border: 2px solid #1f1f1f;
+    border-radius: 10px;
+     background-color: #d97757;
+}
